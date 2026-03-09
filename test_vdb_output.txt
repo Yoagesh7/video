@@ -1,0 +1,53 @@
+﻿============================================================
+  Vector Database -- Self-Test Suite
+============================================================
+
+[TEST 1] Tokenizer
+  Tokens: ['machine', 'learning', 'great', 'field', 'study']
+  [PASS]
+
+[TEST 2] TF-IDF Vectorizer
+  Vocab size: 111 words
+  Embedding dimensions: 3
+  Top terms: ['machine', 'algorithms', 'learning']
+  [PASS]
+
+[TEST 3] Cosine Similarity
+  Same text similarity: 1.0000
+  Similar texts: 0.4202
+  Unrelated texts: 0.0000
+  [PASS]
+
+[TEST 4] VectorStore Search
+  Stored 10 chunks
+  Top 3 results:
+    [0.735] chunk_1: Neural networks are computing systems inspired by biological...
+    [0.050] chunk_3: Unsupervised learning algorithms discover hidden patterns or...
+    [0.049] chunk_2: Supervised learning involves training a model on labelled da...
+  [PASS]
+
+[TEST 5] Save / Load Roundtrip
+  Saved to: C:\Users\yo405\AppData\Local\Temp\test_vdb.json
+  [PASS]
+
+[TEST 6] End-to-End build_and_search()
+  Results: 5 chunks
+  Store: 10 indexed, vocab: 111
+  [PASS]
+
+[TEST 7] Graceful Empty Input
+  [PASS]
+
+============================================================
+  Results Summary
+============================================================
+  [OK]  test_tokenizer
+  [OK]  test_tfidf_vectorizer
+  [OK]  test_cosine_similarity
+  [OK]  test_vector_store_search
+  [OK]  test_save_load
+  [OK]  test_build_and_search
+  [OK]  test_empty_input
+
+  7/7 tests passed.
+============================================================

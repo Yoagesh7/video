@@ -1,0 +1,53 @@
+﻿============================================================
+  PPT Generator -- Self-Test Suite
+============================================================
+
+[TEST 1] Parse Lecture Script
+  Topic: Machine Learning Neural Networks
+  Keywords: data, learning, neural, networks, language
+  Intro length: 250 chars
+  Key points: 3
+  Conclusion length: 169 chars
+  [PASS]
+
+[TEST 2] Parse Fallback (unstructured text)
+  Fallback intro: This is a simple lecture about Python programming....
+  Fallback points: 3
+  [PASS]
+
+[TEST 3] Generate PPT File
+  [PPT] Parsing lecture script ...
+  [PPT] Topic: Machine Learning Neural Networks
+  [PPT] Saved 7 slides to 'C:\Users\yo405\AppData\Local\Temp\test_lecture.pptx'
+  File size: 36661 bytes
+  Slides: 7
+  [PASS]
+
+[TEST 4] PPT Slide Content Verification
+  [PPT] Parsing lecture script ...
+  [PPT] Topic: Machine Learning Neural Networks
+  [PPT] Saved 7 slides to 'C:\Users\yo405\AppData\Local\Temp\test_content.pptx'
+  Title slide contains topic name
+  Last slide has Thank You
+  [PASS]
+
+[TEST 5] Empty/Minimal Script
+  [PPT] Parsing lecture script ...
+  [PPT] Topic: Lecture
+  [PPT] Saved 2 slides to 'C:\Users\yo405\AppData\Local\Temp\test_empty.pptx'
+  [PPT] Parsing lecture script ...
+  [PPT] Topic: Lecture
+  [PPT] Saved 3 slides to 'C:\Users\yo405\AppData\Local\Temp\test_empty.pptx'
+  [PASS]
+
+============================================================
+  Results Summary
+============================================================
+  [OK]  test_parse_script
+  [OK]  test_parse_fallback
+  [OK]  test_generate_ppt
+  [OK]  test_ppt_slide_content
+  [OK]  test_empty_script
+
+  5/5 tests passed.
+============================================================
